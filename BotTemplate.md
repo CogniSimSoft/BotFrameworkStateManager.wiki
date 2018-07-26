@@ -28,3 +28,5 @@ The JSON Bot Template allows developers to load code-less BOTs from JSON using t
 		"DefaultTalkingPoint": "greetingTalkingPoint",
 		"FallbackTalkingPoint": "defaultTalkingPoint"
 	}
+
+The bot will send the defined response when entities ("gratitude", "helpfulness", "selfIdentification") are all fulfilled.
